@@ -19,6 +19,8 @@ import { UpdateAadhaarAddressTutorial } from './pages/UpdateAadhaarAddressTutori
 import { LinkAadhaarPanTutorial } from './pages/LinkAadhaarPanTutorial';
 import { SeniorCitizenCardTutorial } from './pages/SeniorCitizenCardTutorial';
 import { AvyaySchemePage } from './pages/AvyaySchemePage';
+import { BookDoctorAppointmentTutorial } from './pages/BookDoctorAppointmentTutorial';
+import { AyushmanBharatCardTutorial } from './pages/AyushmanBharatCardTutorial';
 import { Learn } from './pages/Learn';
 import { About } from './pages/About';
 import { Contact } from './pages/Contact';
@@ -53,6 +55,8 @@ export default function App() {
             <Route path="/tutorial/link-aadhaar-pan" element={<LinkAadhaarPanTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/tutorial/senior-citizen-card" element={<SeniorCitizenCardTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/tutorial/avyay-scheme" element={<AvyaySchemePage onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
+            <Route path="/tutorial/book-doctor-appointment" element={<BookDoctorAppointmentTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
+            <Route path="/tutorial/ayushman-bharat-card" element={<AyushmanBharatCardTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/tutorial/:id" element={<Tutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/about" element={<About onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/contact" element={<Contact onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />

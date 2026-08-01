@@ -29,7 +29,7 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
       >
         {/* Header bar */}
         <div className="flex items-center justify-between mb-4">
-          <div className="w-14 h-14 bg-indigo-100 text-indigo-600 rounded-2xl flex items-center justify-center shadow-xs">
+          <div className="w-14 h-14 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center shadow-xs">
             <Building size={32} strokeWidth={2.2} />
           </div>
           <button 
@@ -52,9 +52,9 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
         {/* Topics List */}
         <div className="space-y-4">
           {/* Card 1: Download Aadhaar Card */}
-          <div className="p-6 border-2 border-indigo-100 bg-indigo-50/40 rounded-3xl space-y-3 hover:border-indigo-200 transition-colors">
+          <div className="p-6 border-2 border-purple-100 bg-purple-50/40 rounded-3xl space-y-3 hover:border-purple-200 transition-colors">
             <div className="flex items-center gap-3">
-              <div className="p-2.5 bg-indigo-100 text-indigo-700 rounded-xl">
+              <div className="p-2.5 bg-purple-100 text-purple-700 rounded-xl">
                 <FileText size={24} strokeWidth={2.5} />
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
@@ -67,7 +67,7 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('download-aadhaar')}
-                className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+                className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
               >
                 <span>Start Tutorial</span>
                 <ArrowRight size={22} />
@@ -76,9 +76,9 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
           </div>
 
           {/* Card 2: Update Aadhaar Address */}
-          <div className="p-6 border-2 border-indigo-100 bg-indigo-50/40 rounded-3xl space-y-3 hover:border-indigo-200 transition-colors">
+          <div className="p-6 border-2 border-purple-100 bg-purple-50/40 rounded-3xl space-y-3 hover:border-purple-200 transition-colors">
             <div className="flex items-center gap-3">
-              <div className="p-2.5 bg-indigo-100 text-indigo-700 rounded-xl">
+              <div className="p-2.5 bg-purple-100 text-purple-700 rounded-xl">
                 <Home size={24} strokeWidth={2.5} />
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
@@ -91,7 +91,7 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('update-aadhaar-address')}
-                className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+                className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
               >
                 <span>Start Tutorial</span>
                 <ArrowRight size={22} />
@@ -100,9 +100,9 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
           </div>
 
           {/* Card 3: Link Aadhaar with PAN */}
-          <div className="p-6 border-2 border-indigo-100 bg-indigo-50/40 rounded-3xl space-y-3 hover:border-indigo-200 transition-colors">
+          <div className="p-6 border-2 border-purple-100 bg-purple-50/40 rounded-3xl space-y-3 hover:border-purple-200 transition-colors">
             <div className="flex items-center gap-3">
-              <div className="p-2.5 bg-indigo-100 text-indigo-700 rounded-xl">
+              <div className="p-2.5 bg-purple-100 text-purple-700 rounded-xl">
                 <Link size={24} strokeWidth={2.5} />
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
@@ -115,7 +115,7 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('link-aadhaar-pan')}
-                className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+                className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
               >
                 <span>Start Tutorial</span>
                 <ArrowRight size={22} />
@@ -124,9 +124,9 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
           </div>
 
           {/* Card 4: Senior Citizen Card */}
-          <div className="p-6 border-2 border-indigo-100 bg-indigo-50/40 rounded-3xl space-y-3 hover:border-indigo-200 transition-colors">
+          <div className="p-6 border-2 border-purple-100 bg-purple-50/40 rounded-3xl space-y-3 hover:border-purple-200 transition-colors">
             <div className="flex items-center gap-3">
-              <div className="p-2.5 bg-indigo-100 text-indigo-700 rounded-xl">
+              <div className="p-2.5 bg-purple-100 text-purple-700 rounded-xl">
                 <UserCheck size={24} strokeWidth={2.5} />
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
@@ -139,7 +139,7 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('senior-citizen-card')}
-                className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+                className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
               >
                 <span>Start Tutorial</span>
                 <ArrowRight size={22} />
@@ -148,9 +148,9 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
           </div>
 
           {/* Card 5: Atal Vayo Abhyudaya Yojana (AVYAY) */}
-          <div className="p-6 border-2 border-indigo-100 bg-indigo-50/40 rounded-3xl space-y-3 hover:border-indigo-200 transition-colors">
+          <div className="p-6 border-2 border-purple-100 bg-purple-50/40 rounded-3xl space-y-3 hover:border-purple-200 transition-colors">
             <div className="flex items-center gap-3">
-              <div className="p-2.5 bg-indigo-100 text-indigo-700 rounded-xl">
+              <div className="p-2.5 bg-purple-100 text-purple-700 rounded-xl">
                 <Heart size={24} strokeWidth={2.5} />
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
@@ -163,7 +163,7 @@ export const GovtModal: React.FC<GovtModalProps> = ({ lesson, onClose }) => {
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('avyay-scheme')}
-                className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+                className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
               >
                 <span>Learn More</span>
                 <ArrowRight size={22} />

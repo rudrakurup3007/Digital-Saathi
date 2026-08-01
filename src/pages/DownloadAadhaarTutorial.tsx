@@ -35,7 +35,7 @@ const Step1Illustration: React.FC = () => (
     <text x="146" y="50" fill="#64748B" fontSize="9" fontFam="sans-serif">Chrome / Safari Browser</text>
 
     {/* Search Box */}
-    <rect x="106" y="90" width="148" height="40" rx="12" fill="#F8FAFC" stroke="#3B82F6" strokeWidth="2" />
+    <rect x="106" y="90" width="148" height="40" rx="12" fill="#F8FAFC" stroke="#9333EA" strokeWidth="2" />
     <text x="122" y="114" fill="#0F172A" fontSize="12" fontWeight="bold">google.com</text>
 
     {/* Highlight circle */}
@@ -49,16 +49,16 @@ const Step2Illustration: React.FC = () => (
     <rect x="70" y="20" width="220" height="180" rx="16" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2" />
     
     {/* UIDAI Header */}
-    <rect x="70" y="20" width="220" height="40" fill="#1E3A8A" />
+    <rect x="70" y="20" width="220" height="40" fill="#581C87" />
     <text x="180" y="45" textAnchor="middle" fill="white" fontSize="13" fontWeight="extrabold">myaadhaar.uidai.gov.in</text>
 
     {/* Official Portal Banner */}
-    <rect x="85" y="75" width="190" height="50" rx="12" fill="#EFF6FF" stroke="#3B82F6" strokeWidth="1.5" />
-    <text x="180" y="95" textAnchor="middle" fill="#1E40AF" fontSize="12" fontWeight="bold">Official Aadhaar Portal</text>
+    <rect x="85" y="75" width="190" height="50" rx="12" fill="#F3E8FF" stroke="#9333EA" strokeWidth="1.5" />
+    <text x="180" y="95" textAnchor="middle" fill="#6B21A8" fontSize="12" fontWeight="bold">Official Aadhaar Portal</text>
     <text x="180" y="112" textAnchor="middle" fill="#16A34A" fontSize="10" fontWeight="extrabold">✓ Secure UIDAI Website</text>
 
     {/* Visit Button */}
-    <rect x="110" y="140" width="140" height="36" rx="10" fill="#2563EB" />
+    <rect x="110" y="140" width="140" height="36" rx="10" fill="#9333EA" />
     <text x="180" y="163" textAnchor="middle" fill="white" fontSize="12" fontWeight="bold">Visit myAadhaar ➔</text>
 
     <circle cx="180" cy="158" r="24" stroke="#22C55E" strokeWidth="2.5" strokeDasharray="3 3" fill="none" />
@@ -73,11 +73,11 @@ const Step3Illustration: React.FC = () => (
     <text x="180" y="50" textAnchor="middle" fill="#0F172A" fontSize="13" fontWeight="extrabold">myAadhaar Services</text>
 
     {/* Download Aadhaar Tile */}
-    <rect x="100" y="75" width="160" height="75" rx="16" fill="#EFF6FF" stroke="#2563EB" strokeWidth="2.5" />
-    <circle cx="130" cy="112" r="18" fill="#DBEAFE" />
+    <rect x="100" y="75" width="160" height="75" rx="16" fill="#F3E8FF" stroke="#9333EA" strokeWidth="2.5" />
+    <circle cx="130" cy="112" r="18" fill="#E9D5FF" />
     <text x="130" y="118" textAnchor="middle" fontSize="18">📥</text>
-    <text x="160" y="106" fill="#1E40AF" fontSize="12" fontWeight="extrabold">Download</text>
-    <text x="160" y="122" fill="#1E40AF" fontSize="12" fontWeight="extrabold">Aadhaar</text>
+    <text x="160" y="106" fill="#6B21A8" fontSize="12" fontWeight="extrabold">Download</text>
+    <text x="160" y="122" fill="#6B21A8" fontSize="12" fontWeight="extrabold">Aadhaar</text>
 
     <circle cx="180" cy="112" r="42" stroke="#22C55E" strokeWidth="2.5" strokeDasharray="3 3" fill="none" />
   </svg>
@@ -91,11 +91,11 @@ const Step4Illustration: React.FC = () => (
     <text x="180" y="45" textAnchor="middle" fill="#0F172A" fontSize="12" fontWeight="bold">Enter 12-Digit Aadhaar No.</text>
 
     {/* Aadhaar Input Box */}
-    <rect x="100" y="60" width="160" height="38" rx="8" fill="#F8FAFC" stroke="#2563EB" strokeWidth="2" />
+    <rect x="100" y="60" width="160" height="38" rx="8" fill="#F8FAFC" stroke="#9333EA" strokeWidth="2" />
     <text x="180" y="84" textAnchor="middle" fill="#0F172A" fontSize="13" fontWeight="black">5421 - 8901 - 2345</text>
 
     {/* Options tabs */}
-    <rect x="100" y="110" width="50" height="24" rx="6" fill="#2563EB" />
+    <rect x="100" y="110" width="50" height="24" rx="6" fill="#9333EA" />
     <text x="125" y="126" textAnchor="middle" fill="white" fontSize="9" fontWeight="bold">Aadhaar</text>
 
     <rect x="155" y="110" width="50" height="24" rx="6" fill="#E2E8F0" />
@@ -120,7 +120,7 @@ const Step5Illustration: React.FC = () => (
     <text x="180" y="86" textAnchor="middle" fill="#92400E" fontSize="18" fontWeight="black" letterSpacing="4">X 7 K 9 M</text>
 
     {/* Captcha Input */}
-    <rect x="110" y="115" width="140" height="38" rx="8" fill="#F8FAFC" stroke="#2563EB" strokeWidth="2" />
+    <rect x="110" y="115" width="140" height="38" rx="8" fill="#F8FAFC" stroke="#9333EA" strokeWidth="2" />
     <text x="180" y="139" textAnchor="middle" fill="#0F172A" fontSize="14" fontWeight="bold">X7K9M</text>
 
     <circle cx="180" cy="134" r="26" stroke="#22C55E" strokeWidth="2.5" strokeDasharray="3 3" fill="none" />
@@ -151,17 +151,17 @@ const Step7Illustration: React.FC = () => (
     <rect x="106" y="25" width="148" height="170" rx="14" fill="#FFFFFF" />
 
     {/* SMS Popup */}
-    <rect x="114" y="45" width="132" height="60" rx="10" fill="#EFF6FF" stroke="#3B82F6" strokeWidth="1.5" />
-    <text x="124" y="62" fill="#1E40AF" fontSize="10" fontWeight="bold">💬 UIDAI SMS</text>
+    <rect x="114" y="45" width="132" height="60" rx="10" fill="#F3E8FF" stroke="#9333EA" strokeWidth="1.5" />
+    <text x="124" y="62" fill="#6B21A8" fontSize="10" fontWeight="bold">💬 UIDAI SMS</text>
     <text x="124" y="80" fill="#0F172A" fontSize="12" fontWeight="black">OTP is: 8 4 9 2 0 1</text>
 
     {/* Input OTP Boxes */}
     <text x="180" y="125" textAnchor="middle" fill="#475569" fontSize="10" fontWeight="bold">Enter 6-digit OTP</text>
-    <rect x="118" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#2563EB" strokeWidth="2" />
-    <rect x="142" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#2563EB" strokeWidth="2" />
-    <rect x="166" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#2563EB" strokeWidth="2" />
-    <rect x="190" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#2563EB" strokeWidth="2" />
-    <rect x="214" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#2563EB" strokeWidth="2" />
+    <rect x="118" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#9333EA" strokeWidth="2" />
+    <rect x="142" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#9333EA" strokeWidth="2" />
+    <rect x="166" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#9333EA" strokeWidth="2" />
+    <rect x="190" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#9333EA" strokeWidth="2" />
+    <rect x="214" y="135" width="20" height="24" rx="4" fill="#F1F5F9" stroke="#9333EA" strokeWidth="2" />
   </svg>
 );
 
@@ -171,7 +171,7 @@ const Step8Illustration: React.FC = () => (
     <rect x="80" y="20" width="200" height="180" rx="16" fill="#F0FDFA" stroke="#14B8A6" strokeWidth="2" />
 
     {/* Verify & Download Button */}
-    <rect x="100" y="45" width="160" height="40" rx="10" fill="#2563EB" />
+    <rect x="100" y="45" width="160" height="40" rx="10" fill="#9333EA" />
     <text x="180" y="70" textAnchor="middle" fill="white" fontSize="13" fontWeight="extrabold">Verify & Download</text>
 
     {/* Downloaded PDF Icon */}
@@ -264,7 +264,7 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
             <span>Back</span>
           </button>
           
-          <span className="text-xs sm:text-sm font-extrabold bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full border border-indigo-200">
+          <span className="text-xs sm:text-sm font-extrabold bg-purple-100 text-purple-800 px-3 py-1 rounded-full border border-purple-200">
             Government Services
           </span>
         </div>
@@ -273,7 +273,7 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
       <div className="max-w-xl mx-auto px-4 sm:px-6 py-8 space-y-8">
         {/* Title Header */}
         <div className="text-center space-y-4 pt-2">
-          <div className="w-20 h-20 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mx-auto shadow-xs border border-indigo-200">
+          <div className="w-20 h-20 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto shadow-xs border border-purple-200">
             <FileText size={40} strokeWidth={2.2} />
           </div>
 
@@ -287,9 +287,9 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
         </div>
 
         {/* Overview Box */}
-        <div className="bg-indigo-50/80 border-2 border-indigo-200/80 rounded-[2rem] p-6 sm:p-7 space-y-4 shadow-2xs">
-          <div className="flex items-center gap-2.5 text-indigo-950 font-black text-xl sm:text-2xl">
-            <Sparkles size={26} className="text-indigo-600" />
+        <div className="bg-purple-50/80 border-2 border-purple-200/80 rounded-[2rem] p-6 sm:p-7 space-y-4 shadow-2xs">
+          <div className="flex items-center gap-2.5 text-purple-950 font-black text-xl sm:text-2xl">
+            <Sparkles size={26} className="text-purple-600" />
             <h2>What You&apos;ll Need</h2>
           </div>
 
@@ -299,8 +299,8 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
               "Mobile phone linked with your Aadhaar (to receive SMS OTP)",
               "Active internet connection on your phone or computer"
             ].map((item, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-indigo-950 text-base sm:text-lg font-bold leading-relaxed">
-                <span className="p-1 bg-indigo-200/80 text-indigo-800 rounded-full shrink-0 mt-0.5">
+              <li key={idx} className="flex items-start gap-3 text-purple-950 text-base sm:text-lg font-bold leading-relaxed">
+                <span className="p-1 bg-purple-200/80 text-purple-800 rounded-full shrink-0 mt-0.5">
                   <CheckCircle2 size={18} strokeWidth={2.5} />
                 </span>
                 <span>{item}</span>
@@ -318,7 +318,7 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
             >
               {/* Step Banner */}
               <div className="bg-slate-50 border-b border-slate-200/80 px-6 py-4 flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#2563EB] text-white rounded-xl flex items-center justify-center font-black text-xl shadow-2xs">
+                <span className="w-10 h-10 bg-purple-600 text-white rounded-xl flex items-center justify-center font-black text-xl shadow-2xs">
                   {s.step}
                 </span>
                 <span className="text-xl font-extrabold text-[#0F172A]">
@@ -370,7 +370,7 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
         {/* Helpful Tips Section */}
         <section className="space-y-4 pt-4">
           <div className="flex items-center gap-2 text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
-            <Sparkles size={28} className="text-indigo-600" />
+            <Sparkles size={28} className="text-purple-600" />
             <h2>Helpful Tips</h2>
           </div>
 
@@ -383,12 +383,12 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
             ].map((tip, idx) => (
               <div 
                 key={idx} 
-                className="flex items-start gap-3.5 p-4 sm:p-5 bg-indigo-50/80 border border-indigo-200/80 rounded-2xl sm:rounded-3xl shadow-2xs"
+                className="flex items-start gap-3.5 p-4 sm:p-5 bg-purple-50/80 border border-purple-200/80 rounded-2xl sm:rounded-3xl shadow-2xs"
               >
-                <div className="p-1 bg-indigo-100 text-indigo-700 rounded-full shrink-0 mt-0.5">
+                <div className="p-1 bg-purple-100 text-purple-700 rounded-full shrink-0 mt-0.5">
                   <CheckCircle2 size={20} strokeWidth={2.5} />
                 </div>
-                <p className="text-indigo-950 font-semibold text-base sm:text-lg leading-relaxed">
+                <p className="text-purple-950 font-semibold text-base sm:text-lg leading-relaxed">
                   {tip}
                 </p>
               </div>
@@ -411,7 +411,7 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
         <section className="space-y-4 pt-4">
           <button
             onClick={() => navigate('/')}
-            className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-md transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+            className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-md transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
           >
             <span>Back to Home Screen</span>
           </button>
@@ -420,7 +420,7 @@ export const DownloadAadhaarTutorial: React.FC<DownloadAadhaarTutorialProps> = (
             onClick={onOpenCallSaathi}
             className="w-full bg-white hover:bg-slate-50 border-2 border-slate-300 active:scale-[0.98] text-slate-800 font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-2xs transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-slate-200"
           >
-            <Phone size={22} className="text-[#2563EB]" fill="currentColor" />
+            <Phone size={22} className="text-purple-600" fill="currentColor" />
             <span>Ask for more help</span>
           </button>
         </section>

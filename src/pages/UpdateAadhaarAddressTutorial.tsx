@@ -23,7 +23,7 @@ const Step1Illustration: React.FC = () => (
   <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full max-h-64">
     <rect width="360" height="220" rx="16" fill="#F1F5F9" />
     <rect x="70" y="20" width="220" height="180" rx="16" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2" />
-    <rect x="70" y="20" width="220" height="40" fill="#1E3A8A" />
+    <rect x="70" y="20" width="220" height="40" fill="#581C87" />
     <text x="180" y="45" textAnchor="middle" fill="white" fontSize="13" fontWeight="extrabold">myaadhaar.uidai.gov.in</text>
     <rect x="110" y="100" width="140" height="42" rx="10" fill="#16A34A" />
     <text x="180" y="126" textAnchor="middle" fill="white" fontSize="13" fontWeight="bold">Visit myAadhaar ➔</text>
@@ -36,7 +36,7 @@ const Step2Illustration: React.FC = () => (
     <rect width="360" height="220" rx="16" fill="#F1F5F9" />
     <rect x="80" y="20" width="200" height="180" rx="16" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2" />
     <text x="180" y="50" textAnchor="middle" fill="#0F172A" fontSize="13" fontWeight="extrabold">Login to myAadhaar</text>
-    <rect x="100" y="70" width="160" height="34" rx="8" fill="#F8FAFC" stroke="#2563EB" strokeWidth="1.5" />
+    <rect x="100" y="70" width="160" height="34" rx="8" fill="#F8FAFC" stroke="#9333EA" strokeWidth="1.5" />
     <text x="180" y="92" textAnchor="middle" fill="#0F172A" fontSize="12">Enter Aadhaar No.</text>
     <rect x="100" y="120" width="160" height="36" rx="8" fill="#16A34A" />
     <text x="180" y="143" textAnchor="middle" fill="white" fontSize="12" fontWeight="bold">Login with OTP</text>
@@ -50,11 +50,11 @@ const Step3Illustration: React.FC = () => (
     <rect x="80" y="20" width="200" height="180" rx="16" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2" />
     <text x="180" y="50" textAnchor="middle" fill="#0F172A" fontSize="13" fontWeight="extrabold">Services Dashboard</text>
     
-    <rect x="95" y="75" width="170" height="70" rx="14" fill="#EFF6FF" stroke="#2563EB" strokeWidth="2" />
-    <circle cx="125" cy="110" r="18" fill="#DBEAFE" />
+    <rect x="95" y="75" width="170" height="70" rx="14" fill="#F3E8FF" stroke="#9333EA" strokeWidth="2" />
+    <circle cx="125" cy="110" r="18" fill="#E9D5FF" />
     <text x="125" y="116" textAnchor="middle" fontSize="18">🏠</text>
-    <text x="155" y="104" fill="#1E40AF" fontSize="13" fontWeight="extrabold">Address</text>
-    <text x="155" y="120" fill="#1E40AF" fontSize="13" fontWeight="extrabold">Update</text>
+    <text x="155" y="104" fill="#6B21A8" fontSize="13" fontWeight="extrabold">Address</text>
+    <text x="155" y="120" fill="#6B21A8" fontSize="13" fontWeight="extrabold">Update</text>
 
     <circle cx="180" cy="110" r="42" stroke="#22C55E" strokeWidth="2.5" strokeDasharray="3 3" fill="none" />
   </svg>
@@ -69,7 +69,7 @@ const Step4Illustration: React.FC = () => (
     <text x="105" y="79" fill="#64748B" fontSize="10">House No. / Flat No.</text>
     <rect x="95" y="100" width="170" height="30" rx="6" fill="#F8FAFC" stroke="#CBD5E1" strokeWidth="1" />
     <text x="105" y="119" fill="#64748B" fontSize="10">Street / Area / Locality</text>
-    <rect x="95" y="140" width="170" height="30" rx="6" fill="#F8FAFC" stroke="#2563EB" strokeWidth="2" />
+    <rect x="95" y="140" width="170" height="30" rx="6" fill="#F8FAFC" stroke="#9333EA" strokeWidth="2" />
     <text x="105" y="159" fill="#0F172A" fontSize="10" fontWeight="bold">Pincode: 110001</text>
     <circle cx="180" cy="155" r="22" stroke="#22C55E" strokeWidth="2.5" strokeDasharray="3 3" fill="none" />
   </svg>
@@ -82,7 +82,7 @@ const Step5Illustration: React.FC = () => (
     <text x="180" y="45" textAnchor="middle" fill="#0F172A" fontSize="12" fontWeight="bold">Upload Valid Address Proof</text>
     
     <rect x="95" y="60" width="170" height="60" rx="10" fill="#F8FAFC" stroke="#94A3B8" strokeWidth="1.5" strokeDasharray="4 4" />
-    <text x="180" y="88" textAnchor="middle" fill="#2563EB" fontSize="12" fontWeight="bold">📤 Upload Document (PDF/JPG)</text>
+    <text x="180" y="88" textAnchor="middle" fill="#9333EA" fontSize="12" fontWeight="bold">📤 Upload Document (PDF/JPG)</text>
     <text x="180" y="106" textAnchor="middle" fill="#64748B" fontSize="9">Electricity Bill, Passport, Bank Passbook</text>
 
     <circle cx="180" cy="90" r="34" stroke="#22C55E" strokeWidth="2.5" strokeDasharray="3 3" fill="none" />
@@ -94,8 +94,8 @@ const Step6Illustration: React.FC = () => (
     <rect width="360" height="220" rx="16" fill="#F1F5F9" />
     <rect x="80" y="20" width="200" height="180" rx="16" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2" />
     <text x="180" y="45" textAnchor="middle" fill="#0F172A" fontSize="13" fontWeight="extrabold">Review Details</text>
-    <rect x="95" y="60" width="170" height="85" rx="10" fill="#EFF6FF" stroke="#3B82F6" strokeWidth="1" />
-    <text x="105" y="80" fill="#1E40AF" fontSize="10" fontWeight="bold">New Address:</text>
+    <rect x="95" y="60" width="170" height="85" rx="10" fill="#F3E8FF" stroke="#9333EA" strokeWidth="1" />
+    <text x="105" y="80" fill="#6B21A8" fontSize="10" fontWeight="bold">New Address:</text>
     <text x="105" y="98" fill="#0F172A" fontSize="10">House 42, Green Park Extension</text>
     <text x="105" y="114" fill="#0F172A" fontSize="10">New Delhi - 110016</text>
     <text x="105" y="130" fill="#16A34A" fontSize="9" fontWeight="bold">✓ Document Uploaded</text>
@@ -123,9 +123,9 @@ const Step8Illustration: React.FC = () => (
     <circle cx="180" cy="60" r="22" fill="#16A34A" />
     <path d="M171 60 L177 66 L190 53" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
     <text x="180" y="102" textAnchor="middle" fill="#15803D" fontSize="13" fontWeight="extrabold">Request Submitted!</text>
-    <rect x="95" y="118" width="170" height="42" rx="10" fill="#FFFFFF" stroke="#2563EB" strokeWidth="1.5" />
+    <rect x="95" y="118" width="170" height="42" rx="10" fill="#FFFFFF" stroke="#9333EA" strokeWidth="1.5" />
     <text x="180" y="134" textAnchor="middle" fill="#64748B" fontSize="9" fontWeight="bold">Service Request Number (SRN)</text>
-    <text x="180" y="150" textAnchor="middle" fill="#2563EB" fontSize="12" fontWeight="black">S109843219087</text>
+    <text x="180" y="150" textAnchor="middle" fill="#9333EA" fontSize="12" fontWeight="black">S109843219087</text>
 
     <circle cx="180" cy="139" r="26" stroke="#22C55E" strokeWidth="2.5" strokeDasharray="3 3" fill="none" />
   </svg>
@@ -217,7 +217,7 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
             <span>Back</span>
           </button>
           
-          <span className="text-xs sm:text-sm font-extrabold bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full border border-indigo-200">
+          <span className="text-xs sm:text-sm font-extrabold bg-purple-100 text-purple-800 px-3 py-1 rounded-full border border-purple-200">
             Government Services
           </span>
         </div>
@@ -226,7 +226,7 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
       <div className="max-w-xl mx-auto px-4 sm:px-6 py-8 space-y-8">
         {/* Title Header */}
         <div className="text-center space-y-4 pt-2">
-          <div className="w-20 h-20 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mx-auto shadow-xs border border-indigo-200">
+          <div className="w-20 h-20 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto shadow-xs border border-purple-200">
             <Home size={40} strokeWidth={2.2} />
           </div>
 
@@ -240,9 +240,9 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
         </div>
 
         {/* Overview Box */}
-        <div className="bg-indigo-50/80 border-2 border-indigo-200/80 rounded-[2rem] p-6 sm:p-7 space-y-4 shadow-2xs">
-          <div className="flex items-center gap-2.5 text-indigo-950 font-black text-xl sm:text-2xl">
-            <Sparkles size={26} className="text-indigo-600" />
+        <div className="bg-purple-50/80 border-2 border-purple-200/80 rounded-[2rem] p-6 sm:p-7 space-y-4 shadow-2xs">
+          <div className="flex items-center gap-2.5 text-purple-950 font-black text-xl sm:text-2xl">
+            <Sparkles size={26} className="text-purple-600" />
             <h2>What You&apos;ll Need</h2>
           </div>
 
@@ -252,8 +252,8 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
               "Valid Proof of Address document (PDF or clear image)",
               "Active internet connection"
             ].map((item, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-indigo-950 text-base sm:text-lg font-bold leading-relaxed">
-                <span className="p-1 bg-indigo-200/80 text-indigo-800 rounded-full shrink-0 mt-0.5">
+              <li key={idx} className="flex items-start gap-3 text-purple-950 text-base sm:text-lg font-bold leading-relaxed">
+                <span className="p-1 bg-purple-200/80 text-purple-800 rounded-full shrink-0 mt-0.5">
                   <CheckCircle2 size={18} strokeWidth={2.5} />
                 </span>
                 <span>{item}</span>
@@ -271,7 +271,7 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
             >
               {/* Step Banner */}
               <div className="bg-slate-50 border-b border-slate-200/80 px-6 py-4 flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#2563EB] text-white rounded-xl flex items-center justify-center font-black text-xl shadow-2xs">
+                <span className="w-10 h-10 bg-purple-600 text-white rounded-xl flex items-center justify-center font-black text-xl shadow-2xs">
                   {s.step}
                 </span>
                 <span className="text-xl font-extrabold text-[#0F172A]">
@@ -337,7 +337,7 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
         {/* Helpful Tips Section */}
         <section className="space-y-4 pt-4">
           <div className="flex items-center gap-2 text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
-            <Sparkles size={28} className="text-indigo-600" />
+            <Sparkles size={28} className="text-purple-600" />
             <h2>Helpful Tips</h2>
           </div>
 
@@ -349,12 +349,12 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
             ].map((tip, idx) => (
               <div 
                 key={idx} 
-                className="flex items-start gap-3.5 p-4 sm:p-5 bg-indigo-50/80 border border-indigo-200/80 rounded-2xl sm:rounded-3xl shadow-2xs"
+                className="flex items-start gap-3.5 p-4 sm:p-5 bg-purple-50/80 border border-purple-200/80 rounded-2xl sm:rounded-3xl shadow-2xs"
               >
-                <div className="p-1 bg-indigo-100 text-indigo-700 rounded-full shrink-0 mt-0.5">
+                <div className="p-1 bg-purple-100 text-purple-700 rounded-full shrink-0 mt-0.5">
                   <CheckCircle2 size={20} strokeWidth={2.5} />
                 </div>
-                <p className="text-indigo-950 font-semibold text-base sm:text-lg leading-relaxed">
+                <p className="text-purple-950 font-semibold text-base sm:text-lg leading-relaxed">
                   {tip}
                 </p>
               </div>
@@ -366,7 +366,7 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
         <section className="space-y-4 pt-4">
           <button
             onClick={() => navigate('/')}
-            className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-md transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+            className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-md transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
           >
             <span>Back to Home Screen</span>
           </button>
@@ -375,7 +375,7 @@ export const UpdateAadhaarAddressTutorial: React.FC<UpdateAadhaarAddressTutorial
             onClick={onOpenCallSaathi}
             className="w-full bg-white hover:bg-slate-50 border-2 border-slate-300 active:scale-[0.98] text-slate-800 font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-2xs transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-slate-200"
           >
-            <Phone size={22} className="text-[#2563EB]" fill="currentColor" />
+            <Phone size={22} className="text-purple-600" fill="currentColor" />
             <span>Ask for more help</span>
           </button>
         </section>

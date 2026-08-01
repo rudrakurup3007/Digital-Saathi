@@ -5,9 +5,10 @@ import { WhatsAppModal } from '../components/WhatsAppModal';
 import { SmartphoneModal } from '../components/SmartphoneModal';
 import { UpiModal } from '../components/UpiModal';
 import { GovtModal } from '../components/GovtModal';
+import { HealthcareModal } from '../components/HealthcareModal';
 import { LESSONS } from '../data/lessons';
 import { Lesson } from '../types';
-import { ArrowDown, Heart, Phone, Sparkles, CheckCircle2 } from 'lucide-react';
+import { ArrowDown, Sparkles, CheckCircle2 } from 'lucide-react';
 
 interface HomeProps {
   onOpenCallSaathi: () => void;
@@ -19,6 +20,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenCallSaathi }) => {
   const [selectedSmartphoneLesson, setSelectedSmartphoneLesson] = useState<Lesson | null>(null);
   const [selectedUpiLesson, setSelectedUpiLesson] = useState<Lesson | null>(null);
   const [selectedGovtLesson, setSelectedGovtLesson] = useState<Lesson | null>(null);
+  const [selectedHealthcareLesson, setSelectedHealthcareLesson] = useState<Lesson | null>(null);
 
   const handleStartLearning = (lesson: Lesson) => {
     if (lesson.id === 'whatsapp') {
@@ -29,6 +31,8 @@ export const Home: React.FC<HomeProps> = ({ onOpenCallSaathi }) => {
       setSelectedUpiLesson(lesson);
     } else if (lesson.id === 'govt') {
       setSelectedGovtLesson(lesson);
+    } else if (lesson.id === 'healthcare') {
+      setSelectedHealthcareLesson(lesson);
     } else if (lesson.id === 'cyber') {
       navigate('/cyber-safety');
     }
@@ -87,36 +91,8 @@ export const Home: React.FC<HomeProps> = ({ onOpenCallSaathi }) => {
         </div>
       </section>
 
-      {/* "Not sure where to start?" Banner (matching frame 00:03 in video) */}
-      <section className="px-4 sm:px-6 pt-16 pb-8 max-w-xl mx-auto text-center">
-        <div className="bg-white rounded-[2.5rem] p-8 sm:p-10 border-2 border-slate-200 shadow-sm space-y-6">
-          <div className="w-16 h-16 bg-blue-100 text-blue-700 rounded-2xl flex items-center justify-center mx-auto shadow-2xs">
-            <Heart size={36} fill="currentColor" />
-          </div>
-
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
-            Not sure where to start?
-          </h2>
-
-          <p className="text-slate-600 text-lg sm:text-xl leading-relaxed font-normal">
-            Talk to our friendly volunteer who will guide you step by step, in your own language.
-          </p>
-
-          <div className="pt-2">
-            <button
-              onClick={onOpenCallSaathi}
-              className="w-full bg-[#0F172A] hover:bg-slate-800 active:scale-[0.98] text-white font-extrabold py-4 px-8 rounded-2xl text-xl shadow-md transition-all flex items-center justify-center gap-3 focus:outline-none focus:ring-4 focus:ring-slate-300"
-              aria-label="Call a Saathi for friendly guidance"
-            >
-              <Phone size={22} fill="currentColor" />
-              <span>Call a Saathi</span>
-            </button>
-          </div>
-        </div>
-      </section>
-
       {/* Senior Accessibility Promise Footer Card */}
-      <section className="px-4 sm:px-6 max-w-xl mx-auto">
+      <section className="px-4 sm:px-6 max-w-xl mx-auto mt-8 sm:mt-10">
         <div className="bg-emerald-50/80 border border-emerald-200 rounded-3xl p-6 flex items-start gap-4">
           <CheckCircle2 size={28} className="text-emerald-600 shrink-0 mt-0.5" />
           <div className="space-y-1">
@@ -150,6 +126,12 @@ export const Home: React.FC<HomeProps> = ({ onOpenCallSaathi }) => {
       <GovtModal
         lesson={selectedGovtLesson}
         onClose={() => setSelectedGovtLesson(null)}
+      />
+
+      {/* Healthcare Modal Popup */}
+      <HealthcareModal
+        lesson={selectedHealthcareLesson}
+        onClose={() => setSelectedHealthcareLesson(null)}
       />
     </div>
   );

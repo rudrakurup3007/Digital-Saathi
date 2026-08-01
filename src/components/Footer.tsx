@@ -1,6 +1,5 @@
 import React from 'react';
 import { Heart, Phone, ShieldCheck, HeartHandshake, ArrowUp } from 'lucide-react';
-import { HELPLINE_NUMBER } from '../data/lessons';
 
 interface FooterProps {
   onOpenCallSaathi: () => void;
@@ -28,22 +27,18 @@ export const Footer: React.FC<FooterProps> = ({ onOpenCallSaathi }) => {
           Making technology simple and safe for senior citizens.
         </p>
 
-        {/* Call Helpline Card */}
-        <div className="bg-blue-50/80 border-2 border-blue-100 rounded-3xl p-6 shadow-sm">
-          <p className="text-slate-700 font-bold text-base mb-2">
-            Need a hand? Call our helpline at
+        {/* Call a Saathi Card */}
+        <div className="bg-orange-50/80 border-2 border-orange-200/80 rounded-3xl p-6 shadow-xs space-y-3">
+          <p className="text-slate-800 font-extrabold text-lg sm:text-xl">
+            Need assistance from our team?
           </p>
-          <a
-            href={`tel:${HELPLINE_NUMBER.replace(/\s+/g, '')}`}
-            className="text-2xl sm:text-3xl font-black text-blue-700 hover:text-blue-800 underline inline-flex items-center justify-center gap-2.5 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-xl px-3 py-1"
-            aria-label={`Call helpline number ${HELPLINE_NUMBER}`}
+          <button
+            onClick={onOpenCallSaathi}
+            className="w-full bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-xs transition-all inline-flex items-center justify-center gap-2.5 focus:outline-none focus:ring-4 focus:ring-orange-200"
           >
-            <Phone size={26} className="text-blue-600 fill-blue-600" />
-            <span>{HELPLINE_NUMBER}</span>
-          </a>
-          <p className="text-xs text-slate-500 mt-2">
-            Free toll-free assistance in English, Hindi & regional languages
-          </p>
+            <Phone size={22} fill="currentColor" />
+            <span>Call a Saathi</span>
+          </button>
         </div>
 
         {/* Key Values for Senior Users */}

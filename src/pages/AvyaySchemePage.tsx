@@ -93,7 +93,7 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
             <span>Back</span>
           </button>
           
-          <span className="text-xs sm:text-sm font-extrabold bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full border border-indigo-200">
+          <span className="text-xs sm:text-sm font-extrabold bg-purple-100 text-purple-800 px-3 py-1 rounded-full border border-purple-200">
             Government Services
           </span>
         </div>
@@ -102,7 +102,7 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
       <div className="max-w-xl mx-auto px-4 sm:px-6 py-8 space-y-8">
         {/* Title Header */}
         <div className="text-center space-y-4 pt-2">
-          <div className="w-20 h-20 bg-rose-100 text-rose-600 rounded-full flex items-center justify-center mx-auto shadow-xs border border-rose-200">
+          <div className="w-20 h-20 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto shadow-xs border border-purple-200">
             <Heart size={40} strokeWidth={2.2} fill="currentColor" />
           </div>
 
@@ -117,8 +117,8 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
 
         {/* Overview Box */}
         <div className="bg-white border-2 border-slate-200 rounded-[2rem] sm:rounded-[2.5rem] p-6 sm:p-8 space-y-5 shadow-xs">
-          <div className="flex items-center gap-3 text-indigo-950 font-extrabold text-2xl">
-            <span className="p-2 bg-rose-100 text-rose-600 rounded-xl">
+          <div className="flex items-center gap-3 text-purple-950 font-extrabold text-2xl">
+            <span className="p-2 bg-purple-100 text-purple-700 rounded-xl">
               <Shield size={28} />
             </span>
             <h2>About AVYAY Scheme</h2>
@@ -159,7 +159,7 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
         {/* Main Pillars / Components */}
         <section className="space-y-6 pt-2">
           <div className="flex items-center gap-2 text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
-            <Sparkles size={28} className="text-indigo-600" />
+            <Sparkles size={28} className="text-purple-600" />
             <h2>Key Scheme Initiatives</h2>
           </div>
 
@@ -168,7 +168,7 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
               <div key={idx} className="bg-white border-2 border-slate-200 rounded-[2rem] p-6 sm:p-8 space-y-4 shadow-xs">
                 <div className="flex items-center justify-between flex-wrap gap-2">
                   <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900">{c.title}</h3>
-                  <span className="text-xs sm:text-sm font-extrabold bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full border border-indigo-200">
+                  <span className="text-xs sm:text-sm font-extrabold bg-purple-100 text-purple-800 px-3 py-1 rounded-full border border-purple-200">
                     {c.badge}
                   </span>
                 </div>
@@ -193,7 +193,7 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
         {/* Helpful Tips */}
         <section className="space-y-4 pt-2">
           <div className="flex items-center gap-2 text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
-            <Sparkles size={28} className="text-indigo-600" />
+            <Sparkles size={28} className="text-purple-600" />
             <h2>Helpful Tips for Seniors</h2>
           </div>
 
@@ -205,12 +205,12 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
             ].map((tip, idx) => (
               <div 
                 key={idx} 
-                className="flex items-start gap-3.5 p-4 sm:p-5 bg-indigo-50/80 border border-indigo-200/80 rounded-2xl sm:rounded-3xl shadow-2xs"
+                className="flex items-start gap-3.5 p-4 sm:p-5 bg-purple-50/80 border border-purple-200/80 rounded-2xl sm:rounded-3xl shadow-2xs"
               >
-                <div className="p-1 bg-indigo-100 text-indigo-700 rounded-full shrink-0 mt-0.5">
+                <div className="p-1 bg-purple-100 text-purple-700 rounded-full shrink-0 mt-0.5">
                   <CheckCircle2 size={20} strokeWidth={2.5} />
                 </div>
-                <p className="text-indigo-950 font-semibold text-base sm:text-lg leading-relaxed">
+                <p className="text-purple-950 font-semibold text-base sm:text-lg leading-relaxed">
                   {tip}
                 </p>
               </div>
@@ -222,7 +222,7 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
         <section className="space-y-4 pt-4">
           <button
             onClick={() => navigate('/')}
-            className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-md transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+            className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-md transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
           >
             <span>Back to Home Screen</span>
           </button>
@@ -231,7 +231,7 @@ export const AvyaySchemePage: React.FC<AvyaySchemePageProps> = ({ onOpenCallSaat
             onClick={onOpenCallSaathi}
             className="w-full bg-white hover:bg-slate-50 border-2 border-slate-300 active:scale-[0.98] text-slate-800 font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-2xs transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-slate-200"
           >
-            <Phone size={22} className="text-[#2563EB]" fill="currentColor" />
+            <Phone size={22} className="text-purple-600" fill="currentColor" />
             <span>Ask for more help</span>
           </button>
         </section>

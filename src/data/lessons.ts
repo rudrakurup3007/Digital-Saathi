@@ -159,8 +159,8 @@ export const LESSONS: Lesson[] = [
     status: 'available',
     category: 'Government',
     icon: 'Landmark',
-    colorBg: 'bg-indigo-50',
-    colorAccent: 'text-indigo-600',
+    colorBg: 'bg-purple-50',
+    colorAccent: 'text-purple-600',
     illustrationType: 'govt',
     topics: [
       {
@@ -208,14 +208,32 @@ export const LESSONS: Lesson[] = [
   {
     id: 'healthcare',
     title: 'Healthcare',
-    description: 'Learn how to book appointments, order medicines and access healthcare services online.',
+    description: 'Learn how to book doctor appointments online, access government health schemes, and get emergency help.',
     difficulty: 'Easy',
-    status: 'coming-soon',
+    status: 'available',
     category: 'Health',
     icon: 'HeartPulse',
     colorBg: 'bg-teal-50',
     colorAccent: 'text-teal-600',
-    illustrationType: 'healthcare'
+    illustrationType: 'healthcare',
+    topics: [
+      {
+        id: 'book-doctor-appointment',
+        title: 'Book Doctor Appointment',
+        description: 'Learn how to book appointments at leading hospitals, choose a doctor, and prepare for your hospital visit.',
+        icon: 'Calendar',
+        status: 'available',
+        estimatedMinutes: 5
+      },
+      {
+        id: 'ayushman-bharat-card',
+        title: 'Ayushman Bharat Health Card (PM-JAY)',
+        description: 'Learn about the Ayushman Bharat Health Card, its benefits, eligibility, and how to apply online through the official government portal.',
+        icon: 'Heart',
+        status: 'available',
+        estimatedMinutes: 6
+      }
+    ]
   },
   {
     id: 'cyber',
@@ -231,7 +249,34 @@ export const LESSONS: Lesson[] = [
   }
 ];
 
-export const HELPLINE_NUMBER = "1800 123 4567";
+export interface TeamMember {
+  name: string;
+  phone: string;
+  tel: string;
+}
+
+export const TEAM_MEMBERS: TeamMember[] = [
+  {
+    name: 'Mr. Rudra Kurup',
+    phone: '+91 9136088669',
+    tel: 'tel:+919136088669'
+  },
+  {
+    name: 'Mr. Yash Tare',
+    phone: '+91 8424854687',
+    tel: 'tel:+918424854687'
+  },
+  {
+    name: 'Mr. Ayaan Bukrejev',
+    phone: '+91 9920415699',
+    tel: 'tel:+919920415699'
+  },
+  {
+    name: 'Mr. Devesh Prabhu',
+    phone: '+91 8097171490',
+    tel: 'tel:+918097171490'
+  }
+];
 
 export const SUPPORTED_LANGUAGES = [
   "English",

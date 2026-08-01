@@ -1,6 +1,5 @@
 import React from 'react';
-import { Heart, ShieldCheck, Phone, Users, CheckCircle2, Award } from 'lucide-react';
-import { HELPLINE_NUMBER } from '../data/lessons';
+import { Heart, ShieldCheck, Users, CheckCircle2, Phone } from 'lucide-react';
 
 interface AboutProps {
   onOpenCallSaathi: () => void;
@@ -69,14 +68,15 @@ export const About: React.FC<AboutProps> = ({ onOpenCallSaathi }) => {
         </div>
 
         {/* Call to Action */}
-        <div className="bg-blue-50 border-2 border-blue-100 rounded-3xl p-6 text-center space-y-4">
-          <h2 className="text-2xl font-bold text-blue-950">Have questions or need help?</h2>
-          <p className="text-blue-800 text-base">Call our toll-free helpline to speak with a friendly Saathi volunteer.</p>
+        <div className="bg-orange-50 border-2 border-orange-100 rounded-3xl p-6 text-center space-y-4">
+          <h2 className="text-2xl font-bold text-slate-900">Have questions or need help?</h2>
+          <p className="text-slate-700 text-base">Connect directly with our Digital Saathi team members for guidance.</p>
           <button
             onClick={onOpenCallSaathi}
-            className="w-full bg-[#0F172A] hover:bg-slate-800 text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg shadow-sm"
+            className="w-full bg-[#EA580C] hover:bg-[#D97706] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg shadow-sm inline-flex items-center justify-center gap-2"
           >
-            Call Helpline ({HELPLINE_NUMBER})
+            <Phone size={20} fill="currentColor" />
+            <span>Call a Saathi</span>
           </button>
         </div>
       </div>

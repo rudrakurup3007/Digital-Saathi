@@ -26,7 +26,7 @@ const CardOverviewIllustration: React.FC = () => (
     <rect width="360" height="220" rx="16" fill="#F1F5F9" />
     
     {/* Senior Citizen ID Card */}
-    <rect x="60" y="30" width="240" height="150" rx="18" fill="#1E3A8A" stroke="#3B82F6" strokeWidth="2.5" />
+    <rect x="60" y="30" width="240" height="150" rx="18" fill="#581C87" stroke="#9333EA" strokeWidth="2.5" />
     
     {/* Gold Emblem header */}
     <rect x="60" y="30" width="240" height="35" rx="16" fill="#F59E0B" />
@@ -39,8 +39,8 @@ const CardOverviewIllustration: React.FC = () => (
 
     {/* Details */}
     <text x="150" y="95" fill="white" fontSize="13" fontWeight="black">RAMESH SHARMA</text>
-    <text x="150" y="112" fill="#93C5FD" fontSize="10" fontWeight="bold">Age: 68 Years | Male</text>
-    <text x="150" y="128" fill="#93C5FD" fontSize="10" fontWeight="bold">ID No: SC-2026-90812</text>
+    <text x="150" y="112" fill="#E9D5FF" fontSize="10" fontWeight="bold">Age: 68 Years | Male</text>
+    <text x="150" y="128" fill="#E9D5FF" fontSize="10" fontWeight="bold">ID No: SC-2026-90812</text>
     <text x="150" y="144" fill="#F59E0B" fontSize="9" fontWeight="extrabold">✓ Govt Verified Senior Citizen</text>
 
     <circle cx="180" cy="105" r="55" stroke="#22C55E" strokeWidth="2.5" strokeDasharray="3 3" fill="none" />
@@ -54,11 +54,11 @@ const ApplyStepsIllustration: React.FC = () => (
     
     <text x="180" y="45" textAnchor="middle" fill="#0F172A" fontSize="13" fontWeight="extrabold">Citizen Service Portal / Seva Kendra</text>
     
-    <rect x="90" y="65" width="180" height="34" rx="8" fill="#EFF6FF" stroke="#3B82F6" strokeWidth="1.5" />
-    <text x="102" y="86" fill="#1E40AF" fontSize="11" fontWeight="bold">1. Fill Application Form</text>
+    <rect x="90" y="65" width="180" height="34" rx="8" fill="#F3E8FF" stroke="#9333EA" strokeWidth="1.5" />
+    <text x="102" y="86" fill="#6B21A8" fontSize="11" fontWeight="bold">1. Fill Application Form</text>
 
-    <rect x="90" y="108" width="180" height="34" rx="8" fill="#EFF6FF" stroke="#3B82F6" strokeWidth="1.5" />
-    <text x="102" y="129" fill="#1E40AF" fontSize="11" fontWeight="bold">2. Upload Documents</text>
+    <rect x="90" y="108" width="180" height="34" rx="8" fill="#F3E8FF" stroke="#9333EA" strokeWidth="1.5" />
+    <text x="102" y="129" fill="#6B21A8" fontSize="11" fontWeight="bold">2. Upload Documents</text>
 
     <rect x="90" y="150" width="180" height="34" rx="8" fill="#ECFDF5" stroke="#10B981" strokeWidth="1.5" />
     <text x="102" y="171" fill="#065F46" fontSize="11" fontWeight="bold">3. Submit & Get Card</text>
@@ -105,7 +105,7 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
             <span>Back</span>
           </button>
           
-          <span className="text-xs sm:text-sm font-extrabold bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full border border-indigo-200">
+          <span className="text-xs sm:text-sm font-extrabold bg-purple-100 text-purple-800 px-3 py-1 rounded-full border border-purple-200">
             Government Services
           </span>
         </div>
@@ -114,7 +114,7 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
       <div className="max-w-xl mx-auto px-4 sm:px-6 py-8 space-y-10">
         {/* Title Header */}
         <div className="text-center space-y-4 pt-2">
-          <div className="w-20 h-20 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mx-auto shadow-xs border border-indigo-200">
+          <div className="w-20 h-20 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto shadow-xs border border-purple-200">
             <UserCheck size={40} strokeWidth={2.2} />
           </div>
 
@@ -129,8 +129,8 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
 
         {/* Section 1: What is a Senior Citizen Card? */}
         <section className="bg-white rounded-[2rem] sm:rounded-[2.5rem] border-2 border-slate-200 p-6 sm:p-8 space-y-5 shadow-xs">
-          <div className="flex items-center gap-3 text-indigo-950 font-extrabold text-2xl">
-            <span className="p-2 bg-indigo-100 text-indigo-700 rounded-xl">
+          <div className="flex items-center gap-3 text-purple-950 font-extrabold text-2xl">
+            <span className="p-2 bg-purple-100 text-purple-700 rounded-xl">
               <Award size={28} />
             </span>
             <h2>What is a Senior Citizen Card?</h2>
@@ -152,14 +152,14 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
         {/* Section 2: Benefits */}
         <section className="space-y-4">
           <div className="flex items-center gap-2 text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
-            <Sparkles size={28} className="text-indigo-600" />
+            <Sparkles size={28} className="text-purple-600" />
             <h2>Key Benefits</h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {benefits.map((b, idx) => (
-              <div key={idx} className="bg-white border-2 border-indigo-100 p-5 rounded-3xl space-y-2 shadow-2xs hover:border-indigo-200 transition-all">
-                <div className="p-2.5 bg-indigo-50 text-indigo-700 rounded-2xl w-fit">
+              <div key={idx} className="bg-white border-2 border-purple-100 p-5 rounded-3xl space-y-2 shadow-2xs hover:border-purple-200 transition-all">
+                <div className="p-2.5 bg-purple-50 text-purple-700 rounded-2xl w-fit">
                   <CheckCircle2 size={24} />
                 </div>
                 <h3 className="text-lg font-extrabold text-slate-900">{b.title}</h3>
@@ -170,9 +170,9 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
         </section>
 
         {/* Section 3: Eligibility */}
-        <section className="bg-indigo-50/80 border-2 border-indigo-200/80 rounded-[2rem] p-6 sm:p-8 space-y-4 shadow-2xs">
-          <div className="flex items-center gap-3 text-indigo-950 font-extrabold text-2xl">
-            <User size={30} className="text-indigo-700" />
+        <section className="bg-purple-50/80 border-2 border-purple-200/80 rounded-[2rem] p-6 sm:p-8 space-y-4 shadow-2xs">
+          <div className="flex items-center gap-3 text-purple-950 font-extrabold text-2xl">
+            <User size={30} className="text-purple-700" />
             <h2>Eligibility Criteria</h2>
           </div>
 
@@ -182,11 +182,11 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
               "Must be 60 years of age or above",
               "Resident of the issuing state (state-specific rules apply)"
             ].map((elig, idx) => (
-              <li key={idx} className="flex items-start gap-3.5 p-4 bg-white border border-indigo-200/80 rounded-2xl shadow-2xs">
-                <span className="p-1 bg-indigo-100 text-indigo-800 rounded-full shrink-0 mt-0.5">
+              <li key={idx} className="flex items-start gap-3.5 p-4 bg-white border border-purple-200/80 rounded-2xl shadow-2xs">
+                <span className="p-1 bg-purple-100 text-purple-800 rounded-full shrink-0 mt-0.5">
                   <CheckCircle2 size={20} strokeWidth={2.5} />
                 </span>
-                <p className="text-indigo-950 font-bold text-base sm:text-lg leading-relaxed">
+                <p className="text-purple-950 font-bold text-base sm:text-lg leading-relaxed">
                   {elig}
                 </p>
               </li>
@@ -196,8 +196,8 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
 
         {/* Section 4: Documents Required */}
         <section className="bg-white rounded-[2rem] sm:rounded-[2.5rem] border-2 border-slate-200 p-6 sm:p-8 space-y-5 shadow-xs">
-          <div className="flex items-center gap-3 text-indigo-950 font-extrabold text-2xl">
-            <span className="p-2 bg-indigo-100 text-indigo-700 rounded-xl">
+          <div className="flex items-center gap-3 text-purple-950 font-extrabold text-2xl">
+            <span className="p-2 bg-purple-100 text-purple-700 rounded-xl">
               <FileText size={28} />
             </span>
             <h2>Documents Required</h2>
@@ -218,8 +218,8 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
 
         {/* Section 5: How to Apply */}
         <section className="bg-white rounded-[2rem] sm:rounded-[2.5rem] border-2 border-slate-200 p-6 sm:p-8 space-y-6 shadow-xs">
-          <div className="flex items-center gap-3 text-indigo-950 font-extrabold text-2xl">
-            <span className="p-2 bg-indigo-100 text-indigo-700 rounded-xl">
+          <div className="flex items-center gap-3 text-purple-950 font-extrabold text-2xl">
+            <span className="p-2 bg-purple-100 text-purple-700 rounded-xl">
               <Building size={28} />
             </span>
             <h2>How to Apply</h2>
@@ -232,7 +232,7 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
           <div className="space-y-4 pt-2">
             {applySteps.map((st) => (
               <div key={st.step} className="p-4 bg-slate-50 border border-slate-200 rounded-2xl flex items-start gap-3.5">
-                <span className="w-8 h-8 bg-[#2563EB] text-white rounded-xl flex items-center justify-center font-black text-base shrink-0">
+                <span className="w-8 h-8 bg-purple-600 text-white rounded-xl flex items-center justify-center font-black text-base shrink-0">
                   {st.step}
                 </span>
                 <div>
@@ -247,7 +247,7 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
         {/* Section 6: Helpful Tips */}
         <section className="space-y-4 pt-2">
           <div className="flex items-center gap-2 text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
-            <Sparkles size={28} className="text-indigo-600" />
+            <Sparkles size={28} className="text-purple-600" />
             <h2>Helpful Tips</h2>
           </div>
 
@@ -259,12 +259,12 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
             ].map((tip, idx) => (
               <div 
                 key={idx} 
-                className="flex items-start gap-3.5 p-4 sm:p-5 bg-indigo-50/80 border border-indigo-200/80 rounded-2xl sm:rounded-3xl shadow-2xs"
+                className="flex items-start gap-3.5 p-4 sm:p-5 bg-purple-50/80 border border-purple-200/80 rounded-2xl sm:rounded-3xl shadow-2xs"
               >
-                <div className="p-1 bg-indigo-100 text-indigo-700 rounded-full shrink-0 mt-0.5">
+                <div className="p-1 bg-purple-100 text-purple-700 rounded-full shrink-0 mt-0.5">
                   <CheckCircle2 size={20} strokeWidth={2.5} />
                 </div>
-                <p className="text-indigo-950 font-semibold text-base sm:text-lg leading-relaxed">
+                <p className="text-purple-950 font-semibold text-base sm:text-lg leading-relaxed">
                   {tip}
                 </p>
               </div>
@@ -276,7 +276,7 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
         <section className="space-y-4 pt-4">
           <button
             onClick={() => navigate('/')}
-            className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-md transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-blue-200"
+            className="w-full bg-purple-600 hover:bg-purple-700 active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-md transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-purple-200"
           >
             <span>Back to Home Screen</span>
           </button>
@@ -285,7 +285,7 @@ export const SeniorCitizenCardTutorial: React.FC<SeniorCitizenCardTutorialProps>
             onClick={onOpenCallSaathi}
             className="w-full bg-white hover:bg-slate-50 border-2 border-slate-300 active:scale-[0.98] text-slate-800 font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-xl shadow-2xs transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-slate-200"
           >
-            <Phone size={22} className="text-[#2563EB]" fill="currentColor" />
+            <Phone size={22} className="text-purple-600" fill="currentColor" />
             <span>Ask for more help</span>
           </button>
         </section>

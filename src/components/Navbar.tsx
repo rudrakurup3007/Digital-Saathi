@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Heart, Phone, Menu, X, HelpCircle, BookOpen, Info, PhoneCall } from 'lucide-react';
-import { HELPLINE_NUMBER } from '../data/lessons';
 
 interface NavbarProps {
   onOpenCallSaathi: () => void;
@@ -138,7 +137,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCallSaathi }) => {
               className="w-full flex items-center justify-center gap-2.5 bg-[#F3A470] text-white font-bold py-3.5 px-4 rounded-2xl text-base shadow-sm"
             >
               <Phone size={18} fill="currentColor" />
-              <span>Call Helpline ({HELPLINE_NUMBER})</span>
+              <span>Call a Saathi</span>
             </button>
           </div>
         </div>

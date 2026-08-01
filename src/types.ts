@@ -31,11 +31,3 @@ export interface Lesson {
   illustrationType: 'smartphone' | 'whatsapp' | 'upi' | 'govt' | 'healthcare' | 'cyber';
   topics?: TutorialTopic[];
 }
-
-export interface CallbackFormData {
-  name: string;
-  phone: string;
-  language: string;
-  preferredTime: string;
-  topicOfInterest: string;
-}

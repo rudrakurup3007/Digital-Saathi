@@ -1,7 +1,6 @@
-import React, { useState } from 'react';
-import { Phone, X, HeartHandshake, CheckCircle2, User, Globe2, Clock, Send } from 'lucide-react';
-import { HELPLINE_NUMBER, SUPPORTED_LANGUAGES } from '../data/lessons';
-import { CallbackFormData } from '../types';
+import React, { useEffect } from 'react';
+import { Phone, X, User, Heart } from 'lucide-react';
+import { TEAM_MEMBERS } from '../data/lessons';
 
 interface CallSaathiModalProps {
   isOpen: boolean;
@@ -9,166 +8,90 @@ interface CallSaathiModalProps {
 }
 
 export const CallSaathiModal: React.FC<CallSaathiModalProps> = ({ isOpen, onClose }) => {
-  const [submitted, setSubmitted] = useState(false);
-  const [formData, setFormData] = useState<CallbackFormData>({
-    name: '',
-    phone: '',
-    language: 'Hindi (हिंदी)',
-    preferredTime: 'Morning (9 AM - 12 PM)',
-    topicOfInterest: 'WhatsApp & Video Calls'
-  });
+  // Close on Escape key press
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        onClose();
+      }
+    };
+    if (isOpen) {
+      window.addEventListener('keydown', handleKeyDown);
+    }
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitted(true);
-  };
-
-  const resetAndClose = () => {
-    setSubmitted(false);
-    onClose();
-  };
-
   return (
     <div 
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/75 backdrop-blur-xs animate-in fade-in duration-200"
-      onClick={resetAndClose}
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-900/75 backdrop-blur-xs animate-in fade-in duration-200"
+      onClick={onClose}
     >
       <div 
-        className="bg-white w-full max-w-lg rounded-[2.5rem] p-6 sm:p-8 max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 animate-in zoom-in-95 duration-200 space-y-6"
+        className="bg-white w-full max-w-xl rounded-t-[2.5rem] sm:rounded-[2.5rem] p-6 sm:p-8 max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 animate-in slide-in-from-bottom sm:zoom-in-95 duration-200 space-y-6"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header */}
-        <div className="flex items-center justify-between border-b border-slate-100 pb-4">
-          <div className="flex items-center gap-3">
-            <div className="p-3 bg-orange-100 text-[#EA580C] rounded-2xl">
-              <HeartHandshake size={28} />
+        <div className="flex items-start justify-between border-b border-slate-100 pb-4">
+          <div className="flex items-center gap-3.5">
+            <div className="w-14 h-14 bg-orange-100 text-[#EA580C] rounded-2xl flex items-center justify-center shadow-xs shrink-0">
+              <Heart size={30} fill="currentColor" />
             </div>
             <div>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
                 Call a Saathi
               </h2>
-              <p className="text-sm font-medium text-slate-500">
-                Free Patient Digital Assistance
+              <p className="text-slate-600 text-base sm:text-lg font-medium leading-relaxed pt-1">
+                Need assistance? Our Digital Saathi team is happy to help you.
               </p>
             </div>
           </div>
           <button
-            onClick={resetAndClose}
-            className="p-2.5 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400"
+            onClick={onClose}
+            className="w-11 h-11 bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-600 rounded-full flex items-center justify-center transition-all focus:outline-none focus:ring-2 focus:ring-slate-400 shrink-0"
             aria-label="Close modal"
           >
-            <X size={22} />
+            <X size={24} />
           </button>
         </div>
 
-        {submitted ? (
-          <div className="text-center py-6 space-y-5 animate-in zoom-in-95 duration-200">
-            <div className="w-20 h-20 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto shadow-sm">
-              <CheckCircle2 size={48} />
-            </div>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
-              Callback Scheduled!
-            </h3>
-            <p className="text-slate-600 text-lg max-w-md mx-auto leading-relaxed">
-              Thank you, <strong className="text-slate-900">{formData.name || 'Saathi'}</strong>. A friendly volunteer will call you at <strong className="text-slate-900">{formData.phone}</strong> in <strong className="text-slate-900">{formData.language}</strong> during your requested time window.
-            </p>
-            <div className="pt-2">
-              <button
-                onClick={resetAndClose}
-                className="bg-[#0F172A] hover:bg-slate-800 text-white font-extrabold py-3.5 px-8 rounded-2xl text-lg shadow-sm"
-              >
-                Back to Lessons
-              </button>
-            </div>
-          </div>
-        ) : (
-          <div className="space-y-6">
-            {/* Direct Phone Call Box */}
-            <div className="bg-orange-50/80 border-2 border-orange-200/80 rounded-3xl p-5 text-center space-y-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-orange-800 bg-orange-200/60 px-3 py-1 rounded-full">
-                Direct Toll-Free Hotline
-              </span>
-              <p className="text-slate-700 text-base font-semibold">
-                Tap below to speak to a volunteer right now:
-              </p>
+        {/* Team Members List */}
+        <div className="space-y-4 pt-1">
+          {TEAM_MEMBERS.map((member, index) => (
+            <div 
+              key={index}
+              className="p-5 sm:p-6 bg-slate-50/70 border-2 border-slate-200/90 hover:border-orange-300 hover:bg-orange-50/30 rounded-3xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-2xs hover:shadow-md transition-all group"
+            >
+              {/* Left Side: Avatar, Name, Phone */}
+              <div className="flex items-center gap-4">
+                <div className="w-14 h-14 bg-orange-100 text-orange-700 rounded-2xl flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                  <User size={28} strokeWidth={2.2} />
+                </div>
+                <div className="space-y-1">
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-[#0F172A]">
+                    {member.name}
+                  </h3>
+                  <div className="flex items-center gap-2 text-slate-700 font-bold text-base sm:text-lg">
+                    <Phone size={18} className="text-[#EA580C]" fill="currentColor" />
+                    <span>{member.phone}</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Right Side: Direct Call Button */}
               <a
-                href={`tel:${HELPLINE_NUMBER.replace(/\s+/g, '')}`}
-                className="w-full bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-xl sm:text-2xl shadow-sm transition-all flex items-center justify-center gap-3"
+                href={member.tel}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg shadow-sm transition-all focus:outline-none focus:ring-4 focus:ring-orange-200 shrink-0"
               >
-                <Phone size={24} fill="currentColor" />
-                <span>{HELPLINE_NUMBER}</span>
+                <Phone size={20} fill="currentColor" />
+                <span>Call</span>
               </a>
-              <p className="text-xs text-slate-500 font-medium">
-                Available daily from 8:00 AM to 8:00 PM IST
-              </p>
             </div>
-
-            {/* Callback Request Form */}
-            <form onSubmit={handleSubmit} className="space-y-4 pt-2">
-              <div className="flex items-center gap-2 text-slate-900 font-bold text-lg">
-                <Clock size={20} className="text-[#EA580C]" />
-                <span>Or Request a Free Callback</span>
-              </div>
-
-              {/* Name input */}
-              <div>
-                <label className="block text-slate-700 font-bold text-sm mb-1.5 flex items-center gap-2">
-                  <User size={16} /> Your Name
-                </label>
-                <input
-                  type="text"
-                  required
-                  placeholder="e.g. Ramesh Sharma"
-                  value={formData.name}
-                  onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full px-4 py-3 rounded-2xl border-2 border-slate-200 text-slate-900 font-medium text-base focus:outline-none focus:border-orange-500 transition-colors"
-                />
-              </div>
-
-              {/* Phone input */}
-              <div>
-                <label className="block text-slate-700 font-bold text-sm mb-1.5 flex items-center gap-2">
-                  <Phone size={16} /> Mobile Number
-                </label>
-                <input
-                  type="tel"
-                  required
-                  placeholder="e.g. 9876543210"
-                  value={formData.phone}
-                  onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  className="w-full px-4 py-3 rounded-2xl border-2 border-slate-200 text-slate-900 font-medium text-base focus:outline-none focus:border-orange-500 transition-colors"
-                />
-              </div>
-
-              {/* Language selection */}
-              <div>
-                <label className="block text-slate-700 font-bold text-sm mb-1.5 flex items-center gap-2">
-                  <Globe2 size={16} /> Preferred Language
-                </label>
-                <select
-                  value={formData.language}
-                  onChange={(e) => setFormData({ ...formData, language: e.target.value })}
-                  className="w-full px-4 py-3 rounded-2xl border-2 border-slate-200 text-slate-900 font-semibold text-base focus:outline-none focus:border-orange-500 transition-colors bg-white"
-                >
-                  {SUPPORTED_LANGUAGES.map((lang) => (
-                    <option key={lang} value={lang}>{lang}</option>
-                  ))}
-                </select>
-              </div>
-
-              {/* Submit Button */}
-              <button
-                type="submit"
-                className="w-full bg-[#0F172A] hover:bg-slate-800 active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg shadow-sm transition-all flex items-center justify-center gap-2"
-              >
-                <Send size={20} />
-                <span>Schedule Free Call</span>
-              </button>
-            </form>
-          </div>
-        )}
+          ))}
+        </div>
       </div>
     </div>
   );
