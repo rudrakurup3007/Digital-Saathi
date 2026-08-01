@@ -14,6 +14,11 @@ import { ConnectWifiTutorial } from './pages/ConnectWifiTutorial';
 import { FindFilesTutorial } from './pages/FindFilesTutorial';
 import { ScanAndPayTutorial } from './pages/ScanAndPayTutorial';
 import { BankingAppsTutorial } from './pages/BankingAppsTutorial';
+import { DownloadAadhaarTutorial } from './pages/DownloadAadhaarTutorial';
+import { UpdateAadhaarAddressTutorial } from './pages/UpdateAadhaarAddressTutorial';
+import { LinkAadhaarPanTutorial } from './pages/LinkAadhaarPanTutorial';
+import { SeniorCitizenCardTutorial } from './pages/SeniorCitizenCardTutorial';
+import { AvyaySchemePage } from './pages/AvyaySchemePage';
 import { Learn } from './pages/Learn';
 import { About } from './pages/About';
 import { Contact } from './pages/Contact';
@@ -43,6 +48,11 @@ export default function App() {
             <Route path="/tutorial/find-files" element={<FindFilesTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/tutorial/scan-and-pay" element={<ScanAndPayTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/tutorial/banking-apps" element={<BankingAppsTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
+            <Route path="/tutorial/download-aadhaar" element={<DownloadAadhaarTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
+            <Route path="/tutorial/update-aadhaar-address" element={<UpdateAadhaarAddressTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
+            <Route path="/tutorial/link-aadhaar-pan" element={<LinkAadhaarPanTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
+            <Route path="/tutorial/senior-citizen-card" element={<SeniorCitizenCardTutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
+            <Route path="/tutorial/avyay-scheme" element={<AvyaySchemePage onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/tutorial/:id" element={<Tutorial onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/about" element={<About onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />
             <Route path="/contact" element={<Contact onOpenCallSaathi={() => setIsCallSaathiOpen(true)} />} />

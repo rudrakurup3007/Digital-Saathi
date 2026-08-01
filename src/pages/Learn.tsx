@@ -5,6 +5,7 @@ import { LessonCard } from '../components/LessonCard';
 import { WhatsAppModal } from '../components/WhatsAppModal';
 import { SmartphoneModal } from '../components/SmartphoneModal';
 import { UpiModal } from '../components/UpiModal';
+import { GovtModal } from '../components/GovtModal';
 import { Lesson } from '../types';
 import { BookOpen } from 'lucide-react';
 
@@ -17,6 +18,7 @@ export const Learn: React.FC<LearnProps> = ({ onOpenCallSaathi }) => {
   const [selectedWhatsAppLesson, setSelectedWhatsAppLesson] = useState<Lesson | null>(null);
   const [selectedSmartphoneLesson, setSelectedSmartphoneLesson] = useState<Lesson | null>(null);
   const [selectedUpiLesson, setSelectedUpiLesson] = useState<Lesson | null>(null);
+  const [selectedGovtLesson, setSelectedGovtLesson] = useState<Lesson | null>(null);
 
   const handleStart = (l: Lesson) => {
     if (l.id === 'whatsapp') {
@@ -25,6 +27,8 @@ export const Learn: React.FC<LearnProps> = ({ onOpenCallSaathi }) => {
       setSelectedSmartphoneLesson(l);
     } else if (l.id === 'upi') {
       setSelectedUpiLesson(l);
+    } else if (l.id === 'govt') {
+      setSelectedGovtLesson(l);
     } else if (l.id === 'cyber') {
       navigate('/cyber-safety');
     }
@@ -68,6 +72,11 @@ export const Learn: React.FC<LearnProps> = ({ onOpenCallSaathi }) => {
         <UpiModal
           lesson={selectedUpiLesson}
           onClose={() => setSelectedUpiLesson(null)}
+        />
+
+        <GovtModal
+          lesson={selectedGovtLesson}
+          onClose={() => setSelectedGovtLesson(null)}
         />
       </div>
     </div>

@@ -4,6 +4,7 @@ import { LessonCard } from '../components/LessonCard';
 import { WhatsAppModal } from '../components/WhatsAppModal';
 import { SmartphoneModal } from '../components/SmartphoneModal';
 import { UpiModal } from '../components/UpiModal';
+import { GovtModal } from '../components/GovtModal';
 import { LESSONS } from '../data/lessons';
 import { Lesson } from '../types';
 import { ArrowDown, Heart, Phone, Sparkles, CheckCircle2 } from 'lucide-react';
@@ -17,6 +18,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenCallSaathi }) => {
   const [selectedWhatsAppLesson, setSelectedWhatsAppLesson] = useState<Lesson | null>(null);
   const [selectedSmartphoneLesson, setSelectedSmartphoneLesson] = useState<Lesson | null>(null);
   const [selectedUpiLesson, setSelectedUpiLesson] = useState<Lesson | null>(null);
+  const [selectedGovtLesson, setSelectedGovtLesson] = useState<Lesson | null>(null);
 
   const handleStartLearning = (lesson: Lesson) => {
     if (lesson.id === 'whatsapp') {
@@ -25,6 +27,8 @@ export const Home: React.FC<HomeProps> = ({ onOpenCallSaathi }) => {
       setSelectedSmartphoneLesson(lesson);
     } else if (lesson.id === 'upi') {
       setSelectedUpiLesson(lesson);
+    } else if (lesson.id === 'govt') {
+      setSelectedGovtLesson(lesson);
     } else if (lesson.id === 'cyber') {
       navigate('/cyber-safety');
     }
@@ -140,6 +144,12 @@ export const Home: React.FC<HomeProps> = ({ onOpenCallSaathi }) => {
       <UpiModal
         lesson={selectedUpiLesson}
         onClose={() => setSelectedUpiLesson(null)}
+      />
+
+      {/* Government Services Modal Popup */}
+      <GovtModal
+        lesson={selectedGovtLesson}
+        onClose={() => setSelectedGovtLesson(null)}
       />
     </div>
   );

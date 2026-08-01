@@ -153,15 +153,57 @@ export const LESSONS: Lesson[] = [
   },
   {
     id: 'govt',
-    title: 'Govt. Services',
-    description: 'Access pension portals, DigiLocker and medical records online.',
-    difficulty: 'Medium',
-    status: 'coming-soon',
+    title: 'Government Services',
+    description: 'Learn how to use important online government services safely and easily from your smartphone or computer.',
+    difficulty: 'Easy',
+    status: 'available',
     category: 'Government',
     icon: 'Landmark',
-    colorBg: 'bg-purple-50',
-    colorAccent: 'text-purple-600',
-    illustrationType: 'govt'
+    colorBg: 'bg-indigo-50',
+    colorAccent: 'text-indigo-600',
+    illustrationType: 'govt',
+    topics: [
+      {
+        id: 'download-aadhaar',
+        title: 'Download Aadhaar Card',
+        description: 'Learn how to download a digital copy of your Aadhaar Card from the official UIDAI website.',
+        icon: 'FileText',
+        status: 'available',
+        estimatedMinutes: 4
+      },
+      {
+        id: 'update-aadhaar-address',
+        title: 'Update Aadhaar Address',
+        description: 'Learn how to update your residential address online using the official UIDAI portal.',
+        icon: 'Home',
+        status: 'available',
+        estimatedMinutes: 5
+      },
+      {
+        id: 'link-aadhaar-pan',
+        title: 'Link Aadhaar with PAN',
+        description: 'Learn how to link your Aadhaar and PAN Card using the Income Tax Department\'s official website.',
+        icon: 'Link',
+        status: 'available',
+        estimatedMinutes: 4
+      },
+      {
+        id: 'senior-citizen-card',
+        title: 'Senior Citizen Card',
+        description: 'Learn what a Senior Citizen Card is, its benefits, eligibility, and how to apply.',
+        icon: 'UserCheck',
+        status: 'available',
+        estimatedMinutes: 5
+      },
+      {
+        id: 'avyay-scheme',
+        title: 'Atal Vayo Abhyudaya Yojana (AVYAY)',
+        description: 'Learn about the Government of India\'s welfare scheme for senior citizens and the services available under it.',
+        icon: 'Heart',
+        status: 'available',
+        estimatedMinutes: 3
+      }
+    ]
   },
   {
     id: 'healthcare',
