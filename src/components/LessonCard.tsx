@@ -71,7 +71,7 @@ export const LessonCard: React.FC<LessonCardProps> = ({ lesson, onStartLearning 
           {isAvailable ? (
             <button
               onClick={() => onStartLearning(lesson)}
-              className="w-full bg-[#F3A470] hover:bg-[#E8935C] active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
+              className="w-full bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold py-4 px-6 rounded-2xl sm:rounded-3xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
               aria-label={`Start learning ${lesson.title}`}
             >
               <span>Start Learning</span>

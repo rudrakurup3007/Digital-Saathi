@@ -46,24 +46,24 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCallSaathi }) => {
           </Link>
           <Link 
             to="/learn" 
-            className={`transition-colors hover:text-[#F3A470] py-1 px-2 rounded-lg ${
-              isActive('/learn') ? 'text-[#F3A470] font-bold border-b-2 border-[#F3A470]' : 'text-slate-200'
+            className={`transition-colors hover:text-[#EA580C] py-1 px-2 rounded-lg ${
+              isActive('/learn') ? 'text-[#EA580C] font-bold border-b-2 border-[#EA580C]' : 'text-slate-200'
             }`}
           >
             Learn
           </Link>
           <Link 
             to="/about" 
-            className={`transition-colors hover:text-[#F3A470] py-1 px-2 rounded-lg ${
-              isActive('/about') ? 'text-[#F3A470] font-bold border-b-2 border-[#F3A470]' : 'text-slate-200'
+            className={`transition-colors hover:text-[#EA580C] py-1 px-2 rounded-lg ${
+              isActive('/about') ? 'text-[#EA580C] font-bold border-b-2 border-[#EA580C]' : 'text-slate-200'
             }`}
           >
             About
           </Link>
           <Link 
             to="/contact" 
-            className={`transition-colors hover:text-[#F3A470] py-1 px-2 rounded-lg ${
-              isActive('/contact') ? 'text-[#F3A470] font-bold border-b-2 border-[#F3A470]' : 'text-slate-200'
+            className={`transition-colors hover:text-[#EA580C] py-1 px-2 rounded-lg ${
+              isActive('/contact') ? 'text-[#EA580C] font-bold border-b-2 border-[#EA580C]' : 'text-slate-200'
             }`}
           >
             Contact
@@ -74,7 +74,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCallSaathi }) => {
         <div className="hidden sm:flex items-center gap-3">
           <button
             onClick={onOpenCallSaathi}
-            className="flex items-center gap-2 bg-[#F3A470] hover:bg-[#E8935C] active:scale-95 text-white font-bold px-4 py-2.5 rounded-full shadow-sm text-sm transition-all focus:outline-none focus:ring-2 focus:ring-orange-300"
+            className="flex items-center gap-2 bg-[#EA580C] hover:bg-[#D97706] active:scale-95 text-white font-bold px-4 py-2.5 rounded-full shadow-sm text-sm transition-all focus:outline-none focus:ring-2 focus:ring-orange-300"
             aria-label="Call a Saathi for live telephone help"
           >
             <Phone size={16} fill="currentColor" />
@@ -100,7 +100,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCallSaathi }) => {
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-3 text-lg font-bold text-slate-100 p-3 rounded-xl hover:bg-slate-800"
           >
-            <BookOpen size={20} className="text-[#F3A470]" />
+            <BookOpen size={20} className="text-[#EA580C]" />
             Home
           </Link>
           <Link
@@ -108,7 +108,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCallSaathi }) => {
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-3 text-lg font-bold text-slate-100 p-3 rounded-xl hover:bg-slate-800"
           >
-            <HelpCircle size={20} className="text-[#F3A470]" />
+            <HelpCircle size={20} className="text-[#EA580C]" />
             All Lessons
           </Link>
           <Link
@@ -116,7 +116,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCallSaathi }) => {
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-3 text-lg font-bold text-slate-100 p-3 rounded-xl hover:bg-slate-800"
           >
-            <Info size={20} className="text-[#F3A470]" />
+            <Info size={20} className="text-[#EA580C]" />
             About Us
           </Link>
           <Link
@@ -124,7 +124,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCallSaathi }) => {
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-3 text-lg font-bold text-slate-100 p-3 rounded-xl hover:bg-slate-800"
           >
-            <PhoneCall size={20} className="text-[#F3A470]" />
+            <PhoneCall size={20} className="text-[#EA580C]" />
             Contact & Helpline
           </Link>
 
@@ -134,7 +134,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCallSaathi }) => {
                 setMobileMenuOpen(false);
                 onOpenCallSaathi();
               }}
-              className="w-full flex items-center justify-center gap-2.5 bg-[#F3A470] text-white font-bold py-3.5 px-4 rounded-2xl text-base shadow-sm"
+              className="w-full flex items-center justify-center gap-2.5 bg-[#EA580C] hover:bg-[#D97706] text-white font-bold py-3.5 px-4 rounded-2xl text-base shadow-sm"
             >
               <Phone size={18} fill="currentColor" />
               <span>Call a Saathi</span>

@@ -67,7 +67,7 @@ export const SmartphoneModal: React.FC<SmartphoneModalProps> = ({ lesson, onClos
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('save-contact')}
-                className="w-full bg-[#F3A470] hover:bg-[#E8935C] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
+                className="w-full bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
               >
                 <span>Start Tutorial</span>
                 <ArrowRight size={22} />
@@ -91,7 +91,7 @@ export const SmartphoneModal: React.FC<SmartphoneModalProps> = ({ lesson, onClos
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('download-app')}
-                className="w-full bg-[#F3A470] hover:bg-[#E8935C] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
+                className="w-full bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
               >
                 <span>Start Tutorial</span>
                 <ArrowRight size={22} />
@@ -115,7 +115,7 @@ export const SmartphoneModal: React.FC<SmartphoneModalProps> = ({ lesson, onClos
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('connect-wifi')}
-                className="w-full bg-[#F3A470] hover:bg-[#E8935C] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
+                className="w-full bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
               >
                 <span>Start Tutorial</span>
                 <ArrowRight size={22} />
@@ -139,7 +139,7 @@ export const SmartphoneModal: React.FC<SmartphoneModalProps> = ({ lesson, onClos
             <div className="pt-2">
               <button
                 onClick={() => handleStartTopic('find-files')}
-                className="w-full bg-[#F3A470] hover:bg-[#E8935C] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
+                className="w-full bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold py-3.5 px-6 rounded-2xl text-lg sm:text-xl shadow-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-4 focus:ring-orange-200"
               >
                 <span>Start Tutorial</span>
                 <ArrowRight size={22} />

@@ -69,7 +69,7 @@ export const Home: React.FC<HomeProps> = ({ onOpenCallSaathi }) => {
         <div className="pt-2">
           <button
             onClick={scrollToLessons}
-            className="w-full sm:w-auto bg-[#F3A470] hover:bg-[#E8935C] active:scale-[0.98] text-white font-extrabold text-lg sm:text-xl py-4 px-10 rounded-2xl sm:rounded-full shadow-md transition-all inline-flex items-center justify-center gap-3 focus:outline-none focus:ring-4 focus:ring-orange-200"
+            className="w-full sm:w-auto bg-[#EA580C] hover:bg-[#D97706] active:scale-[0.98] text-white font-extrabold text-lg sm:text-xl py-4 px-10 rounded-2xl sm:rounded-full shadow-md transition-all inline-flex items-center justify-center gap-3 focus:outline-none focus:ring-4 focus:ring-orange-200"
           >
             <span>See the lessons</span>
             <ArrowDown size={22} className="animate-bounce" />
