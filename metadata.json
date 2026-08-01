@@ -1,0 +1,6 @@
+{
+  "name": "Digital Saathi",
+  "description": "Senior-friendly digital learning platform offering simple, step-by-step guidance on everyday technology skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
